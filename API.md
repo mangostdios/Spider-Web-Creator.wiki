@@ -1,0 +1,1 @@
+The API has all parts separated with "~"s. It goes like this: `<hash>~<code>` There is a test page that is like this: `#test~<code>`.
